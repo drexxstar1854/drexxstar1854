@@ -9,7 +9,7 @@
 ![JSON](https://img.shields.io/badge/json-007BFF?style=for-the-badge&logo=json&logoColor=FFFFFF)
 ![Rust](https://img.shields.io/badge/Rust-CE412B?style=for-the-badge&logo=rust&logoColor=FFFFFF)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-
+![Bash](https://img.shields.io/badge/Bash-006400?style=for-the-badge&logo=gnubash&logoColor=FFFFFF)
 ## game engines
 I'm not a game developer but i make games sometimes <br>
 ![TIC-80](https://img.shields.io/badge/TIC--80-007BFF?style=for-the-badge)
