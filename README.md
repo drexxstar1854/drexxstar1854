@@ -1,1 +1,1 @@
-<p align="center"><img width="400" src="me.jpg" alt="jpg not loaded :(" /></p>
+<p align="center"><img width="700" height="500" src="me.jpg" alt="jpg not loaded :(" /></p>
